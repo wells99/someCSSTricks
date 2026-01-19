@@ -1,0 +1,41 @@
+* {
+    padding: 10px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(19, 18, 18);
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    width: 350px;
+    border-radius: 16px;
+
+    overflow-x: scroll;
+    background-color: black;
+
+    scroll-snap-type: x proximity;
+
+}
+
+.card {
+    box-sizing: border-box;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 280px;
+    flex-shrink: 0;
+    height: 400px;
+    background-color: gray;
+    border-radius: 4px;
+    
+    background-image: url('assets/head');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    
+    scroll-snap-align: center;
+}
